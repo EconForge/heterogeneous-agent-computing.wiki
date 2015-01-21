@@ -23,4 +23,17 @@ We have a number of other ideas, but the purpose of this session is to solicit i
 <a name='e-publication'/>
 # E-Publication
 
-...
+The [Journal of Statistical Software](http://www.jstatsoft.org/) has been extremely successful in harnessing the power of peer review and citation to drive open collaboration and scientific code development. Code packages are often cross-posted to the Comprehensive R Archive Network ([CRAN](http://cran.r-project.org/)) with descriptions and examples in "[vignettes](http://r-pkgs.had.co.nz/vignettes.html)." The code and the papers are peer-reviewed and citable, thus ensuring that the ^[See some nice discussion of the currently very mature process here]
+
+We are not quite as ambitious here -- 
+
+
+The founder has an excellent presentation outlining the development and current state of the JSS [here](http://gifi.stat.ucla.edu/janspubs/2014/notes/deleeuw_mullen_U_14.pdf), which is recommended reading for anyone interested in collaborative code development in economics.
+
+
+
+ [fun recent presentation from the founder about how they did it, here], and we've been trying to think of simple low-cost ways we might copy that.
+
+Thanks for the insight. It certainly seems that we will need to do some "hacking" of the publication process to get any such incentives to be created. The Journal of Statistical Software has been extremely successful here [fun recent presentation from the founder about how they did it, here], and we've been trying to think of simple low-cost ways we might copy that. Perhaps a "computational letters" page in the back of a leading quantitative methods journal, which might have 1-3 entries on a single page -- each one would be simply title, abstract, and link to a permanent Github academic archive page, which might be an IPython notebook with both math and code. If we could get that, the code contributions would be cite-able in the traditional way. (And perhaps have a unit testing framework and code documenting framework to ease the burden for any code reviewers...)
+
+

@@ -36,9 +36,10 @@
 * [[Related Projects and Resources|languages-and-tools#compilation-of-resources]]
 
 
-**Related Groups**
+**Related Groups and Conferences**
 * [Zotero Reading List](https://www.zotero.org/groups/heterogeneous_agent_computation)
 * SCE
+  * [[CEF 2015|cef2015]]
 * SED
 
 **Notes and Archives**

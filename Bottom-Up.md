@@ -51,7 +51,7 @@ See the Zotero group linked in the sidebar for the formal literature list.
 <a name='important-questions'/>
 ## Important Questions
 
-* What should the API look like? What we've described is essentially an API for these modules. Drive this with an example. [In progress.]
+* What should the API look like? What we've described is essentially an API for these modules. Drive this with an example. [In progress; see the [[API]] page.]
 
 * How to incorporate contributions from people on the cutting edge, who *don't* program in Python / Julia? This is a key concern if we want to incorporate cutting edge researchers.
   * There are ways to generate "wrappers" for C/C++ and Fortran, for use in Python and Julia. These have varying degrees of difficulty of application. See [here](https://wiki.python.org/moin/IntegratingPythonWithOtherLanguages) for Python and [here](http://julia.readthedocs.org/en/latest/manual/calling-c-and-fortran-code/) for Julia

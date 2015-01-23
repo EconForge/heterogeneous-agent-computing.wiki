@@ -27,4 +27,26 @@ The [Journal of Statistical Software](http://www.jstatsoft.org/) (JSS) has been 
 
 We are not quite as ambitious yet. One simple low-cost way of implementing a similar system is a "computational letters" page in the back of a leading quantitative methods journal, which might have 1-3 entries on a single page -- each one would be simply title, abstract, and link to a permanent [Github academic archive page](https://guides.github.com/activities/citable-code/), which might be an IPython or IJulia notebook with both math and code. If we achieve that, code contributions would be cite-able in the traditional way. A simple, standard unit testing framework and code documenting framework can ease the burden of review for reviewers.
 
-Discussion of code "vignettes" can be found [here](http://r-pkgs.had.co.nz/vignettes.html). An academic page with many examples of academic code contributed at vignettes and snippets can be seen [here](http://web.stanford.edu/~hastie/); see in particular his [software page](http://web.stanford.edu/~hastie/swData.htm) for links to work. There is some nice discussion of the currently (very mature) process of submitting code to the JSS in an editor's post [here](http://robjhyndman.com/hyndsight/jss-rpackages/).
+Using current off-the-shelf technology, we believe we could launch a "Computational Letters" nearly instantaneously, possibly in as little as a weekend. The things we would need are:
+
+* [ ] A permanent place to store IPython notebooks, which include code, mathematics, images, tables and references.
+    * Fulfilled by Github's [academic archives option](https://guides.github.com/activities/citable-code/) and the ability to post IPython notebooks as [gists](https://gist.github.com/). See the following additional information:
+    * [Writing Scholarly Notebooks](http://nbviewer.ipython.org/github/ctn-archive/technical-reports/blob/master/writing-scholarly-notebooks.ipynb)
+    * [Quickly sharing notebooks as gists](http://nbviewer.ipython.org/gist/minrk/4982809)
+    * [Gallery of IPython Notebooks](https://github.com/ipython/ipython/wiki/A-gallery-of-interesting-IPython-Notebooks)
+    * [ ] To Do: Confirm that one can create a scholarly, viewable IPython notebook in a Github repository or Gist, which one can then archive as discussed [above](https://guides.github.com/activities/citable-code/). Ideally this process, start to 
+* [ ] A template for what a "scholarly notebook" should look like: math, citations, code examples. See [example](http://nbviewer.ipython.org/github/ctn-archive/technical-reports/blob/master/writing-scholarly-notebooks.ipynb) noted above.
+* [ ] A standard for unit testing and code documentation. This may be considered optional initially but should become standard at some point.
+    * We intend for the code to be peer-reviewed, as well as the content of the vignette. To ease the burden of peer review of code, which can be painful and time-intensive, we should require both [unit testing](https://docs.python.org/2/library/unittest.html) and documentation to follow a style guide.
+    * Examples of style guides for documentation can be found in a few prominent sources, such as Python's [PEP-8](https://www.python.org/dev/peps/pep-0008/), the [Google Style Guide](https://code.google.com/p/google-styleguide/), or a combination with [Sphinx](http://sphinx-doc.org/).
+    * Enforcing a style on the entire code layout may be considered, but may be too far-reaching. 
+
+The first item above can almost certainly be achieved with off-the-shelf tools, right now. The second item can likely be achieved quickly by modifying an already-existing style guide. The final item exists in a number of forms; for example Sargent and Stachurski's excellent [quant-econ](quant-econ.net) project already employ a set documentation and unit-testing framework. 
+
+The technical details can be completely addressed via off-the-shelf, open-source solutions. 
+
+For further examples from the JSS:
+
+* Discussion of code "vignettes" can be found [here](http://r-pkgs.had.co.nz/vignettes.html). 
+* An academic page with many examples of academic code contributed at vignettes and snippets can be seen [here](http://web.stanford.edu/~hastie/); see in particular his [software page](http://web.stanford.edu/~hastie/swData.htm) for links to work. 
+* Nice discussion of the currently (very mature) process of submitting code to the JSS can be found in an editor's post [here](http://robjhyndman.com/hyndsight/jss-rpackages/).

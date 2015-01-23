@@ -10,14 +10,14 @@
 * [[Overview|bottom-up#overview]]
 * [[Suggested Modules List|bottom-up#suggested-modules]]
 * [[Examples in Progress|bottom-up#examples-in-progress]]
-* [[Future Examples to Produce|models-to-build]]
+* [[Model Replication List|models-to-build]]
 * [[Important Questions|bottom-up#important-questions]]
 
 **Top-Down Approach**
 * [[Overview|top-down#overview]]
 * [[Top-down-topics]]
 * [[Extending the Dolo or Dynare languages]]
-* [[Future Examples to Produce|models-to-build]]
+* [[Model Replication List|models-to-build]]
 * [[Important Questions|top-down#important-questions]]
 
 **Participation and E-Publication**

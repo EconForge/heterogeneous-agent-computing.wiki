@@ -20,7 +20,7 @@
 * [[Future Examples to Produce|models-to-build]]
 * [[Important Questions|top-down#important-questions]]
 
-**Gaining Participation**
+**Collaboration and E-Publication**
 * [[Overview | gaining-participation#overview]]
 * [[Incentives for Researchers | gaining-participation#incentives]]
 * [[E-Publication | gaining-participation#e-publication]]

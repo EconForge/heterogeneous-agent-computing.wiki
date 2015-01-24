@@ -1,7 +1,6 @@
 **[[Home|home]]**
 
 **[[About]]**
-* [[Home|home]]
 * [[Getting Started]]
 * [[Next Steps]]
 * [[Roadmap|home#roadmap]]

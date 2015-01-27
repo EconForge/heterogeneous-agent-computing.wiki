@@ -5,11 +5,9 @@ This is a simple "wishlist" of models to build. These are the examples which wil
 
 * [ ] [Bloom 2009] "The Impact of Uncertainty Shocks", Econometrica.
     * A model with heterogeneous firms.
-    * [New]
 
 * [ ] [Bloom-et-al. 2015] "Really Uncertain Business Cycles", R&R
     * Bloom 2009 embedded in a full general equilibrium setting
-    * [New]
 
 * [ ] [Carroll 2012]: "Solving Microeconomic Dynamic Stochastic Optimization Problems: Lecture Notes." [link](http://www.econ2.jhu.edu/people/ccarroll/SolvingMicroDSOPs/)
 
@@ -19,7 +17,6 @@ This is a simple "wishlist" of models to build. These are the examples which wil
 
 * [ ] [Conesa-Krueger-Kitao 2009] "Taxing Capital? Not a Bad Idea after All!" American Economic Review.
     * A life cycle model with endogenous labor decisions.
-    * [New]
 
 * [ ] [denHaan 1997]: "Solving Dynamic Models with Aggregate Shocks and Heterogeneous Agents," Macroeconomic Dynamics.
 
@@ -30,6 +27,9 @@ This is a simple "wishlist" of models to build. These are the examples which wil
 * [ ] [Krusell-Smith 1998]: "Income and Wealth Heterogeneity in the Macroeconomy," Journal of Political Economy, [link](http://aida.wss.yale.edu/smith/250034.pdf)
 
 * [ ] [Storesletten-Telmer-Yaron 2007]: "Asset Pricing with Idiosyncratic Risk and Overlapping Generations," Review of Economic Dynamics.
+
+* [ ] [Telyukova-2013]: "Household Need for Liquidity and the Credit Card Debt Puzzle"
+
 
 #### Canonical Core Models
 

@@ -1,7 +1,6 @@
 **[[Home|home]]**
 
-**About**
-* [[Home|home]]
+**[[About]]**
 * [[Getting Started]]
 * [[Next Steps]]
 * [[Roadmap|home#roadmap]]
@@ -10,17 +9,17 @@
 * [[Overview|bottom-up#overview]]
 * [[Suggested Modules List|bottom-up#suggested-modules]]
 * [[Examples in Progress|bottom-up#examples-in-progress]]
-* [[Future Examples to Produce|models-to-build]]
+* [[Replication Wishlist|models-to-build]]
 * [[Important Questions|bottom-up#important-questions]]
 
 **Top-Down Approach**
 * [[Overview|top-down#overview]]
 * [[Top-down-topics]]
 * [[Extending the Dolo or Dynare languages]]
-* [[Future Examples to Produce|models-to-build]]
+* [[Replication Wishlist|models-to-build]]
 * [[Important Questions|top-down#important-questions]]
 
-**Gaining Participation**
+**Participation and E-Publication**
 * [[Overview | gaining-participation#overview]]
 * [[Incentives for Researchers | gaining-participation#incentives]]
 * [[E-Publication | gaining-participation#e-publication]]
@@ -36,9 +35,10 @@
 * [[Related Projects and Resources|languages-and-tools#compilation-of-resources]]
 
 
-**Related Groups**
+**Related Groups and Conferences**
 * [Zotero Reading List](https://www.zotero.org/groups/heterogeneous_agent_computation)
 * SCE
+  * [[CEF 2015|CEF-2015]]
 * SED
 
 **Notes and Archives**

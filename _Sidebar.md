@@ -46,5 +46,5 @@
 * [[Meeting Summary Notes]]
 
 *In Progress*
-* [[Examples of MC APIs]]
-* [[Papers to add to wishlist]]
+* [[Examples of MC APIs|examples_of_MC_APIs]]
+* [[Papers to add to wishlist|papers_to_add_to_wishlist]]

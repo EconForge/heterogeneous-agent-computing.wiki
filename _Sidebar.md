@@ -44,3 +44,7 @@
 **Notes and Archives**
 * [[Full Meeting Notes | rough-meeting-notes]]
 * [[Meeting Summary Notes]]
+
+*In Progress*
+* [[Examples of MC APIs]]
+* [[Papers to add to wishlist]]

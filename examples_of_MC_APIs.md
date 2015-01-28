@@ -1,4 +1,4 @@
-# Examples and Snippets of Scientific Computing APIs in Python
+## Examples and Snippets of Scientific Computing APIs in Python
 
 As a test case, we look for an example of a general Monte Carlo simulation in Python.
 

@@ -15,11 +15,6 @@ Preliminary ideas include:
 We have a number of other ideas, but the purpose of this session is to solicit input from conference participants on how to make this work.  Specifically, what would motivate THEM to contribute?
 
 
-<a name='incentives'/>
-# Incentives
-
-...
-
 <a name='e-publication'/>
 # E-Publication
 
@@ -50,3 +45,14 @@ For further examples from the JSS:
 * Discussion of code "vignettes" can be found [here](http://r-pkgs.had.co.nz/vignettes.html). 
 * An academic page with many examples of academic code contributed at vignettes and snippets can be seen [here](http://web.stanford.edu/~hastie/); see in particular his [software page](http://web.stanford.edu/~hastie/swData.htm) for links to work. 
 * Nice discussion of the currently (very mature) process of submitting code to the JSS can be found in an editor's post [here](http://robjhyndman.com/hyndsight/jss-rpackages/).
+
+
+<a name='incentives'/>
+# Incentives
+
+To be expanded. The following topics are key ideas for establishing incentives for contribution:
+
+* "Google Summer of Code," for specific, sponsored computational economics projects. Target is particular model replication and module expansion.
+* Creation of specific "artifacts" to include in performance reviews, such as planning targets, vignettes, citation and review as discussed above. Having specific, defined product targets ease this task considerably.
+* "Bounties" for particular well-defined contributions from a sponsoring organization. 
+* A system of well-defined documentation and testing for submitted modules, such that anything which is accepted into the toolkit can clear a threshold of review. Ideally this will dovetail with journals' requirements for posting code.  

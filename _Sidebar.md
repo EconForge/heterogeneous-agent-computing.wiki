@@ -21,8 +21,8 @@
 
 **Participation and E-Publication**
 * [[Overview | gaining-participation#overview]]
-* [[Incentives for Researchers | gaining-participation#incentives]]
 * [[E-Publication | gaining-participation#e-publication]]
+* [[Incentives for Researchers | gaining-participation#incentives]]
 
 **Lessons from Open Source**
 * [[Overview|lessons-from-open-source#overview]]

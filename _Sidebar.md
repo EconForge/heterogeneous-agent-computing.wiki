@@ -7,6 +7,7 @@
 
 **Bottom-Up Approach**
 * [[Overview|bottom-up#overview]]
+* Presentation ([[pdf]|IMF-Heterogeneous-Agents-Slides.pdf]])
 * [[Suggested Modules List|bottom-up#suggested-modules]]
 * [[Examples in Progress|bottom-up#examples-in-progress]]
 * [[Replication Wishlist|models-to-build]]

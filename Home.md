@@ -11,7 +11,7 @@ Researchers should spend their valuable time producing research, not reinventing
 <a name='roadmap'/>
 ## Roadmap
 
-In progress. 
+In progress. The current three baseline steps are:
 
 1. [ ] Produce a partial-equilibrium baseline example of the [MicroDSOP notes](http://www.econ2.jhu.edu/people/ccarroll/SolvingMicroDSOPs), with modular code, API, documentation, and unit testing.  Progress: [=========75%----] complete.
     * Code [============100%]
@@ -29,6 +29,7 @@ In progress.
 
 3. [ ] Produce initial examples of a number of extensions from the baseline framework. 
 
+4. [ ] Implement a framework for publishing and providing credit, citations, and peer review for developing quality intermediate steps in the computational research process. 
 
 ## Work in Progress  
 This wiki is a work in progress. One goal of this wiki is to provide useful, detailed, and easy-to-navigate documentation for the entire Heterogeneous-Agent Computation Project. In the meanwhile, we use it as an easy collaborative platform to record progress, discussions, and "assign tasks" to participants.

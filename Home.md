@@ -18,7 +18,7 @@ In progress. The current three baseline steps are:
     * API  [===========75%--]
     * Documentation [=======50%------]
     * Unit testing  [=======50%------]
-    * (weights: .4, .2, .2, .2)
+        * (weights: .4, .2, .2, .2)
 
 2. [ ] Produce a general-equilibrium baseline example of [The Distribution of Wealth and the Marginal Propensity to Consume](http://www.econ2.jhu.edu/people/ccarroll/papers/cstwMPC/), with modular code, API, documentation, and unit testing. Progress: [====35%---------] complete.
     * Code [=======50%------]

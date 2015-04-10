@@ -25,7 +25,6 @@ In progress. The current three baseline steps are:
     * API  [=======50%------]
     * Documentation [=10%------------]
     * Unit testing  [=10%------------]
-    * (weights: .4, .2, .2, .2)
 
 3. [ ] Produce initial examples of a number of extensions from the baseline framework. 
 

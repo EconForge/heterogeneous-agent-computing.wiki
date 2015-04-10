@@ -1,5 +1,5 @@
 <a name='overview'/>
-<b>Heterogeneous-Agents Computing</b> is a wiki space for participants in the Heterogeneous-Agent Computing (HAC) group intended to track efforts and ideas related to the HAC toolkit.
+<b>Heterogeneous-Agents Computing</b> is a wiki space for participants in the Heterogeneous-Agent Computing 'Kit (HACK) group intended to track efforts and ideas related to the HACK project.
 
 Researchers should spend their valuable time producing research, not reinventing the wheel when it comes to computational tools. The main goals of the project are to produce toolkits which are:
 * Easy to use
@@ -11,8 +11,23 @@ Researchers should spend their valuable time producing research, not reinventing
 <a name='roadmap'/>
 ## Roadmap
 
-(In progress.)
+In progress. 
 
+1. [ ] Produce a partial-equilibrium baseline example of the [MicroDSOP notes](http://www.econ2.jhu.edu/people/ccarroll/SolvingMicroDSOPs), with modular code, API, documentation, and unit testing.  Progress: [=========75%----] complete.
+    * Code [============100%]
+    * API  [===========75%--]
+    * Documentation [=======50%------]
+    * Unit testing  [=======50%------]
+    * (weights: .4, .2, .2, .2)
+
+2. [ ] Produce a general-equilibrium baseline example of [The Distribution of Wealth and the Marginal Propensity to Consume](http://www.econ2.jhu.edu/people/ccarroll/papers/cstwMPC/), with modular code, API, documentation, and unit testing. Progress: [====35%---------] complete.
+    * Code [=======50%------]
+    * API  [=======50%------]
+    * Documentation [=10%------------]
+    * Unit testing  [=10%------------]
+    * (weights: .4, .2, .2, .2)
+
+3. [ ] Produce initial examples of a number of extensions from the baseline framework. 
 
 
 ## Work in Progress  

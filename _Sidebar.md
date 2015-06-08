@@ -43,7 +43,6 @@
 * SED
 
 **Notes and Archives**
-* [[Full Meeting Notes | rough-meeting-notes]]
 * [[Meeting Summary Notes]]
 
 *In Progress*

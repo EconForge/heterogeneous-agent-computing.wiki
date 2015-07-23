@@ -31,4 +31,4 @@ In progress. The current three baseline steps are:
 4. [ ] Implement a framework for publishing and providing credit, citations, and peer review for developing quality intermediate steps in the computational research process. 
 
 ## Work in Progress  
-This wiki is a work in progress. One goal of this wiki is to provide useful, detailed, and easy-to-navigate documentation for the entire Heterogeneous-Agent Computation Project. In the meanwhile, we use it as an easy collaborative platform to record progress, discussions, and "assign tasks" to participants. We invite you revisions and updates.
+This wiki is a work in progress. One goal of this wiki is to provide useful, detailed, and easy-to-navigate documentation for the entire Heterogeneous-Agent Computation Project. In the meanwhile, we use it as an easy collaborative platform to record progress, discussions, and "assign tasks" to participants. We invite your revisions and updates.

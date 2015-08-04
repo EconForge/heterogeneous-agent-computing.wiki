@@ -3,26 +3,26 @@
 This is a very simple place to keep a "to do" list for those involved in development and applications of the Heterogeneous-Agent Computational toolKit. Names and rough "tasks-lists" will be noted below.
 
 
-### Gary Anderson
+#### Gary Anderson
 
-### Christopher Carroll
+#### Christopher Carroll
 
-### Daniel Grodzicki
+#### Daniel Grodzicki
 
-### David Low
+#### David Low
 
-### Nathan Palmer
+#### Nathan Palmer
 
 * [x] "How to capture each of our roles?"
 * [x] "What are the 3 steps" to get the code working on your machine?"
 * [x] Mailing list
 
-### Erick Sager
+#### Erick Sager
 
-### Matthew White
+#### Matthew White
 
-### Pablo Winant
+#### Pablo Winant
 
-### Weifeng Wu
+#### Weifeng Wu
 
-### Jiaxiong Yao
+#### Jiaxiong Yao

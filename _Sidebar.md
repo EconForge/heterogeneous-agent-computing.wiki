@@ -2,6 +2,7 @@
 
 **[[About]]**
 * [[Getting Started]]
+* [[Getting Involved]]
 * [[Next Steps]]
 * [[Roadmap|home#roadmap]]
 

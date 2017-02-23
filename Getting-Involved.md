@@ -5,4 +5,5 @@ Add yourself to this table (should be clear how to extend from context) and let 
  Name                     | Email address                 | Github username
  ------------------------ | ----------------------------- | ------------------
  Nathan Palmer            | npalmer4@gmu.edu              | [npalmer](https://github.com/npalmer)
+ Michael Gelman           | mgelman@umich.edu             | [mgelman](https://github.com/mgelman)
  Your name                | you@you.you                   | youongithub
